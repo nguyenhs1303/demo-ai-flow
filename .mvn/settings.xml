@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Project-local settings: no mirror, so Maven uses Maven Central directly. -->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"/>
